@@ -1,5 +1,18 @@
 # download-paper-collection
 
+<!-- techdou-show:begin -->
+
+![Download Paper Collection — 一张文献表，整理一批论文](.github/readme/techdou-show.webp)
+
+从 Excel 文献表批量下载有权访问的论文，核对 PDF 并按工作表和期刊或会议归档，再列出未完成项。
+
+**可以这样问**
+
+> 按这张 Excel 表下载我能访问的论文，再对下载结果做题名深度核验，按期刊或会议归档，把缺的列出来。
+
+<!-- techdou-show:end -->
+
+
 > A ZCode skill for batch downloading, organizing, and validating academic papers from heterogeneous Excel literature lists — across open-access sources, institutional proxies, and browser-automated fallback.
 
 ## What it does
